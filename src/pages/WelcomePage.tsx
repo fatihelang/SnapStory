@@ -16,7 +16,7 @@ export function WelcomePage() {
         Snap<span className="text-accent">Story</span>
       </h1>
       <p className="relative max-w-md text-lg text-ink-soft">
-        Tugas kombis jir, effort banget lho ya
+        Capture Your Moment, Create Your Story.
       </p>
       <button
         onClick={next}
